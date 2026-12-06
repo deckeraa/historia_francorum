@@ -346,14 +346,14 @@
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="90708.3504000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="218" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="100.0008" PAGEYPOS="91540.3536000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="219" NAM="" MNAM="Latin left" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="91540.3536000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="220" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
-        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="417782379" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1112140.0008" gYpos="3766711187206.61" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="417782379" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1112140.0008" gYpos="3776991851388.74" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
                 <trail ALIGN="1"/>
             </StoryText>
         </MASTEROBJECT>
-        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1822787674" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="40762880722.0008" gYpos="3766453151452.49" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1822787674" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="40899136402.0008" gYpos="3776733815634.62" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
@@ -9843,11 +9843,15 @@
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="2"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="I will be a Father to them, and they will be sons to me."/>
-                <ITEXT CH=" This is a variant reading from 2 Samuel 7:14 in the Vulgate: Ego erō eī in patrem, et ipse erit mihi in fīlium. The LXX agrees with the Vulgate in using the singular: ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα καὶ αὐτὸς ἔσται μοι εἰς υἱόν. Possibly Gregory switched to the plural to emphasize his view that the 'son' of David is the Christian church; this view receives some support from the presence of 'and if his unrighteousness should come, I will chasten him with the rod of men' (sometimes rendered 'when he commits iniquity, I will discipline him with the rod of men' (ESV)) καὶ ἐὰν ἔλθῃ ἡ ἀδικία αὐτοῦ, καὶ ἐλέγξω αὐτὸν ἐν ῥάβδῳ ἀνδρῶν; this verse does not make sense as pertaining to Christ as He cannot sin."/>
+                <ITEXT CH=" This is a variant reading from 2 Samuel 7:14 in the Vulgate: "/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="Ego erō eī in patrem, et ipse erit mihi in fīlium"/>
+                <ITEXT CH=". The LXX agrees with the Vulgate in using the singular: ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα καὶ αὐτὸς ἔσται μοι εἰς υἱόν. Possibly Gregory switched to the plural to emphasize his view that the 'son' of David is the Christian church; this view receives some support from the presence of 'and if his unrighteousness should come, I will chasten him with the rod of men' (sometimes rendered 'when he commits iniquity, I will discipline him with the rod of men' (ESV)) καὶ ἐὰν ἔλθῃ ἡ ἀδικία αὐτοῦ, καὶ ἐλέγξω αὐτὸν ἐν ῥάβδῳ ἀνδρῶν; this verse does not make sense as pertaining to Christ as He cannot sin."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="3"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="For if He had said this of His only-begotten Son, He never would have placed the angels before Him."/>
-                <ITEXT CH=" Gregory's argument is that since in Luke 24:36 the angels are listed before the son ὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός that therefore this 'son' must not be the eternal Son but rather refer to something else, namely the Christian people."/>
+                <ITEXT CH=" Gregory's argument is that since in Luke 24:36 the angels are listed before the son "/>
+                <ITEXT FONT="DejaVu Serif Book" CH="οὐδὲ οἱ ἄγγελοι τῶν οὐρανῶν οὐδὲ ὁ υἱός"/>
+                <ITEXT CH=" that therefore this 'son' must not be the eternal Son but rather refer to something else, namely the Christian people."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="4"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="And our end is Christ Himself."/>
@@ -11459,7 +11463,7 @@
                 <ITEXT CH=". By 'beginning' Gregory is referring to how Abraham was a major figure in redemption history, not that he was absolutely the first believer in the true God."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="4"/>
-                <ITEXT FONT="DejaVu Serif Italic" CH="To this one (Abraham) Christ our Lord showed that he (Jesus) would be born and would suffer for us, in the changing of of the sacrificial victim."/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="To this one (Abraham) Christ our Lord showed that he (Jesus) would be born and would suffer for us, in the changing of the sacrificial victim."/>
                 <ITEXT CH=" In Genesis 22 Abraham plans on sacrificing his son Isaac, but at the last moment God command him to switch out the sacrificial victim for a ram caught in a thicket. Taken allegorically, this account is about how Christ takes our place as the sacrificial victim."/>
                 <trail PARENT="footnotes"/>
             </StoryText>
@@ -11659,15 +11663,18 @@
         <PAGEOBJECT XPOS="136.0008" YPOS="48575.3885350319" OwnPage="115" ItemID="651910395" PTYPE="4" WIDTH="522" HEIGHT="64.8152866242017" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 64.8153 L0 64.8153 L0 0 Z" copath="M0 0 L522 0 L522 64.8153 L0 64.8153 L0 0 Z" gXpos="136.0008" gYpos="48575.3885350319" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="1Spelled "/>
+                <ITEXT FEATURES="inherit superscript" CH="1"/>
+                <ITEXT CH="Spelled "/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="hodiequae"/>
                 <ITEXT CH=" in the MGH critical text."/>
                 <para PARENT="footnotes"/>
-                <ITEXT CH="2Spelled "/>
+                <ITEXT FEATURES="inherit superscript" CH="2"/>
+                <ITEXT CH="Spelled "/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="celebre"/>
                 <ITEXT CH=" in the MGH critical text."/>
                 <para PARENT="footnotes"/>
-                <ITEXT CH="3In Genesis 17:5 God changed Abraham's name from Abram to Abraham."/>
+                <ITEXT FEATURES="inherit superscript" CH="3"/>
+                <ITEXT CH="In Genesis 17:5 God changed Abraham's name from Abram to Abraham."/>
                 <trail PARENT="footnotes"/>
             </StoryText>
         </PAGEOBJECT>
@@ -13336,7 +13343,7 @@
             <StoryText>
                 <DefaultStyle/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
-                <ITEXT FONT="DejaVu Serif Italic" CH="But that (path) which coming up to the sea, returns holding (to) the short of the lake."/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="But that (path) which coming up to the sea, returns holding (to) the shore of the lake."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="2"/>
                 <ITEXT CH="Exodus 14:2"/>
@@ -15406,9 +15413,9 @@
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="4"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="But as we recognize the man, neither you (are able to return) the benefactor of God, nor are we able to return the Son of God."/>
-                <ITEXT CH=" In this story, the soldiers escape prosecution by pointing out that the priests failed to guard their prisoner. I am uncertain what Gregory means by "/>
+                <ITEXT CH=" In this story, the soldiers escape prosecution by pointing out that the priests failed to guard their prisoner. It is unclear to me what Gregory means by "/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="ut virum āgnōscimus"/>
-                <ITEXT CH=". TODO"/>
+                <ITEXT CH="."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="5"/>
                 <ITEXT CH="Here the 'benefactor of God' is Joseph of Arithmathea, who did a good deed for God by giving Jesus a proper burial."/>
@@ -15653,7 +15660,7 @@
             <StoryText>
                 <DefaultStyle/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
-                <ITEXT FONT="DejaVu Serif Italic" CH="It is reported that the Apostle James, when he had seen the deceased Lord on the cross, pronouncing an oath and swearing that he would never (again) eat bread, unless he saw the risen Lord."/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="It is reported that the Apostle James, when he had seen the deceased Lord on the cross, pronounced an oath and swore that he would never (again) eat bread, unless he saw the risen Lord."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="2"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="This is James the Just, whom is called the brother of the Lord, because he had been born the son of another wife of Joseph."/>
