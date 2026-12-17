@@ -346,14 +346,14 @@
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="90708.3504000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="218" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="100.0008" PAGEYPOS="91540.3536000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="219" NAM="" MNAM="Latin left" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="91540.3536000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="220" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
-        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="417782379" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1112140.0008" gYpos="3788831885088.6" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="417782379" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1112140.0008" gYpos="3793464279226" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
                 <trail ALIGN="1"/>
             </StoryText>
         </MASTEROBJECT>
-        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1822787674" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="41056059322.0008" gYpos="3788573849334.48" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1822787674" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="41117455162.0008" gYpos="3793206243471.88" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
@@ -22666,7 +22666,7 @@
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="2"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="Which was held to be the Lord's."/>
-                <ITEXT CH=" Gregory is saying that St. Martin as believed to have passed away on a Sunday."/>
+                <ITEXT CH=" Gregory is saying that St. Martin was believed to have passed away on a Sunday."/>
                 <trail PARENT="footnotes"/>
             </StoryText>
         </PAGEOBJECT>
@@ -22844,7 +22844,7 @@
         <PAGEOBJECT XPOS="136.0008" YPOS="89080.3440000001" OwnPage="213" ItemID="878162715" PTYPE="4" WIDTH="522" HEIGHT="381.261095541282" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 381.261 L0 381.261 L0 0 Z" copath="M0 0 L522 0 L522 381.261 L0 381.261 L0 0 Z" gXpos="136.0008" gYpos="89080.3440000001" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Dīcēbant enim Pictavī: 'Noster est monachus, nōbīs abbās exstitit, nōs requīrimus commendātum. Sufficiat vōbīs, quod, dum esset in mundō episcopus, ūsī fuistis eius conloquium, participāstis convīviō, fīrmātī fuistis benedictiōnibus, īnsuper et virtūtibus iocundātī. Sufficiant ergō vōbīs ista omnia, nōbīs liceat auferre vel cadāver exanimum'. . Ad haec Turonicī respondēbant: 'Sī virtūtum"/>
+                <ITEXT CH="Dīcēbant enim Pictavī: 'Noster est monachus, nōbīs abbās exstitit, nōs requīrimus commendātum. Sufficiat vōbīs, quod, dum esset in mundō episcopus, ūsī fuistis eius conloquium, participāstis convīviō, fīrmātī fuistis benedictiōnibus, īnsuper et virtūtibus iocundātī. Sufficiant ergō vōbīs ista omnia, nōbīs liceat auferre vel cadāver exanimum'. Ad haec Turonicī respondēbant: 'Sī virtūtum"/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
                 <ITEXT CH=" nōbīs facta sufficere dīcitis, scītōte, quia vōbīscum positus amplius est quam hīc operātus. Nam, ut"/>
                 <ITEXT FEATURES="inherit superscript" CH="2"/>
@@ -23102,7 +23102,17 @@
         <PAGEOBJECT XPOS="136.0008" YPOS="89912.3472000001" OwnPage="215" ItemID="886586603" PTYPE="4" WIDTH="522" HEIGHT="259.168723566749" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 259.169 L0 259.169 L0 0 Z" copath="M0 0 L522 0 L522 259.169 L0 259.169 L0 0 Z" gXpos="136.0008" gYpos="89912.3472000001" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Hīs ergō lītigantibus, sōle1 ruente diēs clauditur, corpusque in mediō positum, fīrmātīs2 serīs ustīs, ab utrōque populō cūstōdītur, futūrum ut māne factō ā Pictavīs per violentiam auferrētur. Sed Deus omnipotēns nōluit urbem Turonicam ā propriō frūstrārī patrōnō. Dēnique nocte mediā omnēs3 Pictavī somnō fatīgātī comprimuntur, nec ūllus superfuit, quī ex hāc multitūdine vigilāret. Igitur ubi Turonicī eōs cōnspiciunt obdormīsse, adpraehēnsam sānctissimī corporis glēbam4, aliī5 per fenestram ēiciunt, aliī ā forīs suscipiunt, positumque in nāvī, cum omnī populō per Vigennam fluvium dēscendunt, ingressīque Ligeris alveum, ad urbem Turonicam cum magnīs laudibus psallentīque dīrigunt cōpiōsō."/>
+                <ITEXT CH="Hīs ergō lītigantibus, sōle"/>
+                <ITEXT FEATURES="inherit superscript" CH="1"/>
+                <ITEXT CH=" ruente diēs clauditur, corpusque in mediō positum, fīrmātīs"/>
+                <ITEXT FEATURES="inherit superscript" CH="2"/>
+                <ITEXT CH=" serīs ustīs, ab utrōque populō cūstōdītur, futūrum ut māne factō ā Pictavīs per violentiam auferrētur. Sed Deus omnipotēns nōluit urbem Turonicam ā propriō frūstrārī patrōnō. Dēnique nocte mediā omnēs"/>
+                <ITEXT FEATURES="inherit superscript" CH="3"/>
+                <ITEXT CH=" Pictavī somnō fatīgātī comprimuntur, nec ūllus superfuit, quī ex hāc multitūdine vigilāret. Igitur ubi Turonicī eōs cōnspiciunt obdormīsse, adpraehēnsam sānctissimī corporis glēbam"/>
+                <ITEXT FEATURES="inherit superscript" CH="4"/>
+                <ITEXT CH=", aliī"/>
+                <ITEXT FEATURES="inherit superscript" CH="5"/>
+                <ITEXT CH=" per fenestram ēiciunt, aliī ā forīs suscipiunt, positumque in nāvī, cum omnī populō per Vigennam fluvium dēscendunt, ingressīque Ligeris alveum, ad urbem Turonicam cum magnīs laudibus psallentīque dīrigunt cōpiōsō."/>
                 <trail PARENT="Latin"/>
             </StoryText>
         </PAGEOBJECT>
