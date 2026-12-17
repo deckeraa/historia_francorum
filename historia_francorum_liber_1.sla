@@ -346,14 +346,14 @@
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="90708.3504000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="218" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="100.0008" PAGEYPOS="91540.3536000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="219" NAM="" MNAM="Latin left" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="91540.3536000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="220" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
-        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="417782379" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1112140.0008" gYpos="3819958322889.01" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="417782379" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1112140.0008" gYpos="3851120316346.18" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
                 <trail ALIGN="1"/>
             </StoryText>
         </MASTEROBJECT>
-        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1822787674" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="41468596282.0008" gYpos="3819700287134.89" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1822787674" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="41881604482.0008" gYpos="3850862280592.06" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
@@ -427,7 +427,7 @@
                 <trail PARENT="Chapter Heading"/>
             </StoryText>
         </PAGEOBJECT>
-        <PAGEOBJECT XPOS="136.0008" YPOS="1720.008" OwnPage="3" ItemID="1836856826" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="748.0004" gYpos="888.0046" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <PAGEOBJECT XPOS="766.0008" YPOS="1720.008" OwnPage="4" ItemID="1836856826" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="1378.0004" gYpos="888.0046" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <para PARENT="Chapter Heading"/>
@@ -440,7 +440,7 @@
                 <ITEXT FONT="DejaVu Serif Italic" CH="Historia Francōrum"/>
                 <ITEXT CH=" is a history of the Franks written during the Merovingian Period. Book One covers history starting from the beginning of the world and ending around the death of St. Martin of Tours in 397 AD."/>
                 <para PARENT="Introduction"/>
-                <ITEXT CH="  "/>
+                <ITEXT CH=" "/>
                 <para PARENT="Introduction"/>
                 <ITEXT CH="This reader's edition was produced to meet the following goals:"/>
                 <para PARENT="Introduction"/>
@@ -455,6 +455,10 @@
                 <ITEXT CH="    - to provide footnotes and maps."/>
                 <para PARENT="Introduction"/>
                 <ITEXT CH="    - to provide a simplified version of the text to give intermediate students an easy introduction to the vocabulary and concepts used in the original version."/>
+                <para PARENT="Introduction"/>
+                <para PARENT="Introduction"/>
+                <tab/>
+                <ITEXT CH="The simplified version has around 4541 words. The original version has around  7285 words. "/>
                 <para PARENT="Introduction"/>
                 <para PARENT="Introduction"/>
                 <tab/>
@@ -538,7 +542,7 @@
                 <ItemAttribute Name="TOC" Type="none" Value="Versiō Simplicissima" Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
             </PageItemAttributes>
         </PAGEOBJECT>
-        <PAGEOBJECT XPOS="766.0008" YPOS="973.146496815287" OwnPage="2" ItemID="424243291" PTYPE="4" WIDTH="522" HEIGHT="351.286624203822" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 351.287 L0 351.287 L0 0 Z" copath="M0 0 L522 0 L522 351.287 L0 351.287 L0 0 Z" gXpos="766.0008" gYpos="973.146496815287" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <PAGEOBJECT XPOS="766.0008" YPOS="973.146496815287" OwnPage="2" ItemID="424243291" PTYPE="4" WIDTH="522" HEIGHT="561.019108280255" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 561.019 L0 561.019 L0 0 Z" copath="M0 0 L522 0 L522 561.019 L0 561.019 L0 0 Z" gXpos="766.0008" gYpos="973.146496815287" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="1030168267" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <ITEXT CH="Intrōductiō"/>
@@ -556,6 +560,194 @@
                 <ITEXT CH="2. Dē Cain et Abel."/>
                 <tab/>
                 <ITEXT CH="12"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="3. Dē Enoch iūstō."/>
+                <tab/>
+                <ITEXT CH="12"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="4. Dē dīluviō."/>
+                <tab/>
+                <ITEXT CH="14"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="5. Dē Chus et īdōlatrīā."/>
+                <tab/>
+                <ITEXT CH="14"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="6. Dē Babylōniā."/>
+                <tab/>
+                <ITEXT CH="16"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="7. Dē Ābrahām et Ninō."/>
+                <tab/>
+                <ITEXT CH="18"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="8. Dē Isaāc, Isau, et Iōb et Iācōb."/>
+                <tab/>
+                <ITEXT CH="20"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="9. Dē Iōsēph in Aegyptō."/>
+                <tab/>
+                <ITEXT CH="22"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="10. Dē trānsitū rubrī maris."/>
+                <tab/>
+                <ITEXT CH="24"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="11. Dē populō in dēsertō et Iosūe."/>
+                <tab/>
+                <ITEXT CH="28"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="12. Dē captīvitāte populī Isrāhēlīticī et generātiōnibus ūsque Dāvīd."/>
+                <tab/>
+                <ITEXT CH="28"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="13. Dē Salamōne et aedificātiōne templī."/>
+                <tab/>
+                <ITEXT CH="30"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="14. Dē dīvīsiōne rēgnī Isrāhēlīticī."/>
+                <tab/>
+                <ITEXT CH="30"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="15. Dē captīvitāte in Babylōniā."/>
+                <tab/>
+                <ITEXT CH="32"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="16. Dē nātīvitāte Chrīstī."/>
+                <tab/>
+                <ITEXT CH="34"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="17. Dē dīversīs gentium rēgnīs."/>
+                <tab/>
+                <ITEXT CH="34"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="18. Quō tempore Lugdūnum sit condita."/>
+                <tab/>
+                <ITEXT CH="34"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="19. Dē mūneribus magōrum et necem īnfantium."/>
+                <tab/>
+                <ITEXT CH="36"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="20. Dē mīrābilibus et passiōne Chrīstī."/>
+                <tab/>
+                <ITEXT CH="36"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="21. Dē Iōsēph, quī eum sepelīvit."/>
+                <tab/>
+                <ITEXT CH="38"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="22. Dē Iacobō apostolō."/>
+                <tab/>
+                <ITEXT CH="38"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="23. Dē diē resurrēctiōnis dominicae."/>
+                <tab/>
+                <ITEXT CH="40"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="24. Dē ascēnsiōne Dominī."/>
+                <tab/>
+                <ITEXT CH="40"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="25. Dē passiōne apostolōrum atque Nerōne."/>
+                <tab/>
+                <ITEXT CH="42"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="26. Dē Iacobō, Mārcō et Iōhanne ēvangelistā."/>
+                <tab/>
+                <ITEXT CH="44"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="27. Dē persecūtiōne sub Traiānō."/>
+                <tab/>
+                <ITEXT CH="46"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="28. Dē Adriānō."/>
+                <tab/>
+                <ITEXT CH="46"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="29. Dē sānctō Phōtīnō, Hireneō vel reliquīs martyribus Lugdūnēnsibus."/>
+                <tab/>
+                <ITEXT CH="48"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="30. Dē septem virīs in Gallīs ad praedicandum missīs."/>
+                <tab/>
+                <ITEXT CH="50"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="31. Dē ecclēsiā Biturigā."/>
+                <tab/>
+                <ITEXT CH="56"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="32. Dē Chrocō et dē dēlūbrō Arvernō."/>
+                <tab/>
+                <ITEXT CH="58"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="33. Dē martyribus quī circā Arvernum passī sunt."/>
+                <tab/>
+                <ITEXT CH="60"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="34. Dē sānctō Prīvātō martyre."/>
+                <tab/>
+                <ITEXT CH="60"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="35. Dē Quirīnō episcopō et martyre."/>
+                <tab/>
+                <ITEXT CH="62"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="36. Dē nātīvitāte sānctī Mārtīnī et crucis inventiōne."/>
+                <tab/>
+                <ITEXT CH="64"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="37. Dē Iacobō Nisebēnō episcopō."/>
+                <tab/>
+                <ITEXT CH="66"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="38. Dē trānsitū Antōniī monachī."/>
+                <tab/>
+                <ITEXT CH="66"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="39. Dē adventū sānctī Mārtīnī."/>
+                <tab/>
+                <ITEXT CH="68"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="40. Dē Melaniā mātrōnā."/>
+                <tab/>
+                <ITEXT CH="68"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="41. Dē interitū Valentis imperātōris."/>
+                <tab/>
+                <ITEXT CH="70"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="42. Dē imperiō Theodosiī."/>
+                <tab/>
+                <ITEXT CH="72"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="43. Dē interitū Maximī tyrannī."/>
+                <tab/>
+                <ITEXT CH="72"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="44. Dē Urbicō Arvernōrum episcopō."/>
+                <tab/>
+                <ITEXT CH="74"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="45. Dē sānctō Illidiō episcopō."/>
+                <tab/>
+                <ITEXT CH="76"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="46. Dē Nepotianō atque Artemiō episcopīs."/>
+                <tab/>
+                <ITEXT CH="76"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="47. Dē castitāte amantium."/>
+                <tab/>
+                <ITEXT CH="78"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="48. Dē trānsitū sānctī Mārtīnī."/>
+                <tab/>
+                <ITEXT CH="82"/>
+                <para PARENT="TOC"/>
+                <ITEXT CH="Versiō Orīginālis"/>
+                <tab/>
+                <ITEXT CH="86"/>
                 <para PARENT="TOC"/>
                 <ITEXT CH="Maps"/>
                 <tab/>
@@ -1235,6 +1427,7 @@
             <PageItemAttributes>
                 <ItemAttribute Name="TOC" Type="none" Value="1. Dē Ādām et Ewā" Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
                 <ItemAttribute Name="TOC" Type="none" Value="2. Dē Cain et Abel." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="3. Dē Enoch iūstō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
             </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="5469.55414012739" OwnPage="11" ItemID="2118649946" PTYPE="4" WIDTH="522" HEIGHT="99.0573248407636" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 99.0573 L0 99.0573 L0 0 Z" copath="M0 0 L522 0 L522 99.0573 L0 99.0573 L0 0 Z" gXpos="136.0008" gYpos="5469.55414012739" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
@@ -1442,6 +1635,10 @@
                 <ITEXT CH=" est vīventem stēllam."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="4. Dē dīluviō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="5. Dē Chus et īdōlatrīā." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="6330.024" OwnPage="13" ItemID="448916251" PTYPE="4" WIDTH="522" HEIGHT="40.2180382165607" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 40.218 L0 40.218 L0 0 Z" copath="M0 0 L522 0 L522 40.218 L0 40.218 L0 0 Z" gXpos="136.0008" gYpos="6330.024" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -1667,6 +1864,9 @@
                 <ITEXT CH="Hominēs multiplicātī sunt. Ēgressī sunt ab Oriente et repperērunt campum, nōmine Senachar. In quō campō aedificābant cīvitātem. Volēbant cōnstruere turrem ūsque caelum. Sed Deus cōnfūtāvit linguam eōrum et dispersit eōs in ūniversā terrā. Nōmen cīvitātis erat Babēl, hoc est cōnfūsiō, eō quod Deus cōnfūtāvit linguās eōrum. Haec est Babylōnia ā Nebroth gigante aedificāta, fīliō Chus. Mūrus Babylōniae erat ex latere īnfūsō bitūmine. Mūrus habēbat in lātum cubitōs quīnquāgintā, altitūdinis cubitōs 200, in circuitū stadia 470. 25 portae per ūnumquodque latus sitae sunt, quae faciunt 100. Portae erant mīrae magnitūdinis et fōrmātae sunt ex aere."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="6. Dē Babylōniā." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="6712.0272" OwnPage="16" ItemID="452786843" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="6712.0272" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -1842,6 +2042,9 @@
                 <ITEXT CH="Hoc holocaustum, quod Ābrahām sacrificāvit, erat in monte Calvāriae, quō Dominus crucīfīxus est."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="7. Dē Ābrahām et Ninō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="7938.03821656051" OwnPage="17" ItemID="456595515" PTYPE="4" WIDTH="522" HEIGHT="199.337579617834" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 199.338 L0 199.338 L0 0 Z" copath="M0 0 L522 0 L522 199.338 L0 199.338 L0 0 Z" gXpos="136.0008" gYpos="7938.03821656051" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -2043,6 +2246,9 @@
                 <ITEXT CH=" omnī facultāte."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="8. Dē Isaāc, Isau, et Iōb et Iācōb." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="8589.24840764331" OwnPage="19" ItemID="460014043" PTYPE="4" WIDTH="522" HEIGHT="140.636942675161" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 140.637 L0 140.637 L0 0 Z" copath="M0 0 L522 0 L522 140.637 L0 140.637 L0 0 Z" gXpos="136.0008" gYpos="8589.24840764331" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -2192,6 +2398,9 @@
                 <ITEXT CH=" autem Iōsēph atque Pharaōne, cūncta generātiō subicitur servitūtī. Quae līberātur per Moysēn post decem plāgās Aegyptī. Pharaō dēmersus est marī Rubrō."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="9. Dē Iōsēph in Aegyptō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="9684.3821656051" OwnPage="21" ItemID="463767515" PTYPE="4" WIDTH="522" HEIGHT="44.0254777070058" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 44.0255 L0 44.0255 L0 0 Z" copath="M0 0 L522 0 L522 44.0255 L0 44.0255 L0 0 Z" gXpos="136.0008" gYpos="9684.3821656051" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -2436,6 +2645,9 @@
                 <ITEXT CH="Rēx Aegyptī, dē hāc cīvitāte, iit cum exercitū magnō ad persequendum Hebraeōs. Rēx iit ab Nīlō ad occidentālem plagam maris rubrī. Stāgnum, nōmine 'Gulf of Suez', dē mare Rubrō prōgreditur, habēns in longō mīlia circiter quīnquāgintā, in lātō autem decem et octō. In huius stāgnī capite Clysma cīvitās aedificāta est, nōn propter fertilitātem locī (erat sterile), sed propter portum. Nāvēs ab Indiīs veniēbant ad portum Clysmae."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="10. Dē trānsitū rubrī maris." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="10459.1082802548" OwnPage="23" ItemID="466454235" PTYPE="4" WIDTH="522" HEIGHT="69.0955414012751" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 69.0955 L0 69.0955 L0 0 Z" copath="M0 0 L522 0 L522 69.0955 L0 69.0955 L0 0 Z" gXpos="136.0008" gYpos="10459.1082802548" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -2868,6 +3080,10 @@
                 <ITEXT CH="Isrāhēlitae, post trānsitum, postpōnunt praecepta dīvīna et saepe subiugantur in servitiō aliēnigenārum. Sed ingemīscunt Deō et, tribuente Dominō, līberantur per brachium virōrum fortium. Post haec, Isrāhēlitae postulant rēgem ā Dominō, sīcut reliquae gentēs habent; accipiunt prīmum Saūl, deinde Dāvīd. Ab Ābrahām ergō ūsque ad Dāvīd generātiōnēs 14: id est Ābrahām, Isaāc, Iācōb, Iūdās, Phārēs, Esdrom, Āram, Aminadab, Naasōn, Salma, Boaz, Obeth, Iesse, Dāvīd. Dāvīd autem genuit Salamōnem dē Bersabee."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="11. Dē populō in dēsertō et Iosūe." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="12. Dē captīvitāte populī Isrāhēlīticī et generātiōnibus ūsque Dāvīd." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="11704.0464" OwnPage="28" ItemID="478494507" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="11704.0464" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -3056,6 +3272,10 @@
                 <ITEXT CH="Post mortem autem Salamōnis, rēgnum dīvīsum est in duās partēs per dūritiam Roboae. Roboam rēgnābat duās tribūs, quod Iūdā appellābātur; Hieroboam rēgnābat decem tribūs, quod Isrāhēl vocābātur. Post haec dēclīnāvērunt ad īdōlatrīam."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="13. Dē Salamōne et aedificātiōne templī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="14. Dē dīvīsiōne rēgnī Isrāhēlīticī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="12950.8280254777" OwnPage="29" ItemID="479000203" PTYPE="4" WIDTH="522" HEIGHT="34.394904458597" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 34.3949 L0 34.3949 L0 0 Z" copath="M0 0 L522 0 L522 34.3949 L0 34.3949 L0 0 Z" gXpos="136.0008" gYpos="12950.8280254777" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -3289,6 +3509,9 @@
                 <ITEXT CH="Dominus, īrātus contrā eōs, excitāvit Nabūchodonosor, quī abdūxit eōs captīvōs in Babylōniam cum omnibus ōrnāmentīs templī. In quā captīvitāte, Danihel prophēta erat inlaesus inter ēsurientēs leōnēs, et trēs puerī erant inlaesī in mediō īgnium. In hāc captīvitāte Hiezechihēl prophētāvit et Hesdrās prophēta nātus est. Ā Dāvīd autem ūsque ad dēsōlātiōnem templī et trānsmigrātiōnem in Babylōniā generātiōnēs 14, id est Dāvīd, Salamōn, Roboam, Abia, Asa, Iosaphath, Ioram, Ozia, Ioatha, Achaz, Ezechihēl, Mannasēs, Amōn, Iosiās. In hīs ergō 14 generātiōnibus annī inveniuntur numerō 390. Dē hāc vērō captīvitāte līberantur per Zorobabel. Posteā, Zorobabel restituit et templum et cīvitātem. Sed haec captīvitās gerit typum illīus captīvitātis in quā anima peccātrīx abdūcitur: nisi Zorobabel, id est Chrīstus, līberāverit, anima exsulāvit horribiliter. Ipse enim Dominus in ēvangeliō dīcit: Sī vōs Fīlius līberāverit, vērē līberī eritis. Haec vērō captīvitās annīs 70 fuisse dīcitur."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="15. Dē captīvitāte in Babylōniā." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="13368.0528" OwnPage="32" ItemID="482221931" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="13368.0528" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -3520,6 +3743,11 @@
                 <ITEXT CH="Post hōs, Iūlius Caesar fuit imperātor prīmus. Iūlius Caesar obtinuit monarchiam imperiī. Secundus imperātor erat Octāviānus, nepōs Iūliī Caesaris, quem Augustum vocant, ā quō et mēnsis Augustus est vocitātus. Cuius nōnō decimō imperiī annō, Lugdūnum Galliārum condita est."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="16. Dē nātīvitāte Chrīstī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="17. Dē dīversīs gentium rēgnīs." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="18. Quō tempore Lugdūnum sit condita." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="14200.056" OwnPage="34" ItemID="487004523" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="14200.056" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -3726,6 +3954,10 @@
                 <ITEXT CH="Dominus noster Iēsūs Chrīstus praedicāvit paenitentiam et fēcit multa signa et prōdigia: fēcit aquam in vīnum, extīnxit febrēs, līberāvit obsessōs ab inmundīs spīritibus, et fēcit alia multa. Sed Iūdaēī, plēnī invidiā, volēbant interficere eum. Ergō, ut veterum vātum conplērentur ōrācula, Chrīstus ā discipulō trāditur, ā pontificibus condemnātur, ā Iūdaeīs inlūditur, cum inīquīs crucīfīgitur, ā mīlitibus, āmissō spīritū, cūstōdītur. Tenebrae super ūniversum mundum factae sunt, et multī hominēs cōnfessī sunt Iēsūm esse fīlium Deī."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="19. Dē mūneribus magōrum et necem īnfantium." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="20. Dē mīrābilibus et passiōne Chrīstī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="15032.0592" OwnPage="36" ItemID="491077675" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="15032.0592" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -3956,6 +4188,10 @@
                 <ITEXT CH=" pānem, nisi Dominum cerneret resurgentem. Dominus spoliāvit Tartarum cum triumphō et rediit in tertiā diē. Dominus ostendit sē Iacobō et dīxit: 'Surge, Iacobe, et comede, quia iam ā mortuīs resurrēxī'. Hic est Iacobus iūstus quī erat frāter Dominī."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="21. Dē Iōsēph, quī eum sepelīvit." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="22. Dē Iacobō apostolō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="16276.5859872611" OwnPage="37" ItemID="499617851" PTYPE="4" WIDTH="522" HEIGHT="58.7006369426763" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 58.7006 L0 58.7006 L0 0 Z" copath="M0 0 L522 0 L522 58.7006 L0 58.7006 L0 0 Z" gXpos="136.0008" gYpos="16276.5859872611" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -4177,6 +4413,10 @@
                 <ITEXT CH="Dē ascēnsiōne Dominī et dē interitū Pīlātī atque Hērōdis. Dominus resurrēxit et per quadrāgintā diēs dīcēbat cum discipulīs dē rēgnō Deī, tunc iit in nūbe in caelum et resēdit ad dexteram Patris. Pīlātus autem scrīpsit gesta Chrīstī in epistulā et mīsit gesta ad Tiberium Caesarem. Quae gesta apud nōs hodiē retinentur scrīpta. Tiberius lēgit gesta in senātū. Pīlātus autem nōn erat impūnītus, ob scelere suae malitiae, et sē interfēcit cum propriīs manibus. Sīc et Hērōdēs rēx, dum saevit apostolōs Dominī, percussus est dīvīnitus ob tanta scelera; Hērōdēs habēbat vermēs in ventre eius et quoque sē interfēcit cum propriīs manibus."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="23. Dē diē resurrēctiōnis dominicae." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="24. Dē ascēnsiōne Dominī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="16696.0656" OwnPage="40" ItemID="504152267" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="16696.0656" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -4410,6 +4650,9 @@
                 <ITEXT CH="Beātus Petrus apostolus iit ad Rōmam sub imperātōre Claudiō, quārtō ab Augustō. In Rōmā Petrus praedicāvit, et conprobāvit Chrīstum esse fīlium Deī in multīs virtūtibus. Ab illīs diēbus erant multī Chrīstiānī apud cīvitātem Rōmānam. Tunc erat invidia in corde imperātōris. Nam Nerō ille luxuriōsus, vānus atque superbus, excitāvit persecūtiōnem prīmus contrā Chrīstiānōs. Nerō habēbat sēcum Simōnem magum, virum malitiae et magicae artis. Nerō iussit Petrum interficī cruce et Paulum interficī gladiō. Sed erat sēditiō contrā Nerōnem et Nerō sē interfēcit cum manū propriā prope Rōmam."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="25. Dē passiōne apostolōrum atque Nerōne." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="17528.0688" OwnPage="42" ItemID="504919467" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="17528.0688" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -4577,6 +4820,9 @@
                 <ITEXT CH=" sē dēposuit in sepulchrō. Hic Iōannēs fertur nōn gustāre mortem, dōnec Dominus rediit, ipsō in ēvangeliīs ita dīcente: Sīc eum volō manēre, dōnec veniam."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="26. Dē Iacobō, Mārcō et Iōhanne ēvangelistā." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="18653.9617834395" OwnPage="43" ItemID="509574891" PTYPE="4" WIDTH="522" HEIGHT="49.52866242038" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 49.5287 L0 49.5287 L0 0 Z" copath="M0 0 L522 0 L522 49.5287 L0 49.5287 L0 0 Z" gXpos="136.0008" gYpos="18653.9617834395" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -4789,6 +5035,10 @@
                 <ITEXT CH="Et Iūstīnus philosophus scrīpsit librōs catholicae ecclēsiae. Tunc Iūstīnus philosophus corōnātus est cum martyriō prō Chrīstī nōmine. In Asiā persecūtiō surrēxit et beātissimus Policarpus corōnātus est cum martyriō prō Chrīstī nōmine. Policarpus erat discipulus Iōhannis apostolī. Et in Gallīs multī corōnātī sunt cum gemmīs caelestibus per martyrium prō Chrīstī nōmine. Habēmus hodiē historiās passiōnum eārum."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="27. Dē persecūtiōne sub Traiānō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="28. Dē Adriānō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="19729.5286624204" OwnPage="45" ItemID="512952331" PTYPE="4" WIDTH="522" HEIGHT="133.810150318481" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 133.81 L0 133.81 L0 0 Z" copath="M0 0 L522 0 L522 133.81 L0 133.81 L0 0 Z" gXpos="136.0008" gYpos="19729.5286624204" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -5003,6 +5253,9 @@
                 <ITEXT CH="Ex quibus martyribus, Sānctus Phōtīnus erat prīmus episcopus Lugdūnēnsis ecclēsiae. Phōtīnus erat plēnus diērum et passus est prō Chrīstī nōmine. Beātissimus Hireneus erat successor huius martyris. Hireneus dīrēctus est ad hanc urbem ā beātō Policarpō. Hireneus reddidit cīvitātem ad Chrīstiānam in parvō spatiō temporis cum praedicātiōne suā. Sed persecūtiō vēnit, et diabolus fēcit bella per tyrannum, et tanta ibi multitūdō Chrīstiānōrum iugulāta est ob cōnfessiōne Chrīstī, ut per platēās flūmina currerent dē sanguine Chrīstiānō. Nōn possumus numerāre illōs martyrēs, nec possumus colligere nōmina eōrum, sed Dominus habet nōmina eōrum in librō vītae. Beātus Hireneus quoque dēdicāvit vītam eius per martyrium. Post hunc, 48 martyrēs passī sunt, ex quibus prīmum fuisse legimus Vectium Epagātum."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="29. Dē sānctō Phōtīnō, Hireneō vel reliquīs martyribus Lugdūnēnsibus." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="20024.0784" OwnPage="48" ItemID="517220075" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="20024.0784" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -5213,6 +5466,9 @@
                 <ITEXT CH="Valentīniānus et Novatiānus tunc erant prīncipēs hereticōrum."/>
                 <trail PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="30. Dē septem virīs in Gallīs ad praedicandum missīs." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="20856.0816" OwnPage="50" ItemID="522095515" PTYPE="4" WIDTH="522" HEIGHT="719.999999999989" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="20856.0816" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -5647,6 +5903,9 @@
                 <ITEXT CH="Discipulī martyrum iērunt ad Biturigās cīvitātem et praedicāvērunt. Nōnnūllī hominēs crēdidērunt, et clēricī ōrdinātī sunt. Sed Chrīstiānī erant pauperēs et nōn potuērunt aedificāre ecclēsiam. Hominēs dīvitēs erant pāgānī et nōluērunt adiuvāre Chrīstiānōs. Sed ūnus vir, prīmus senātor Galliārum, quī erat dē stirpe Vectī Epagātī, factus est Chrīstiānus. Tunc dedit domum eius Chrīstiānīs, et Chrīstiānī domum suam fēcērunt ecclēsiam."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="31. Dē ecclēsiā Biturigā." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="23352.0912" OwnPage="56" ItemID="530417147" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="23352.0912" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -5769,6 +6028,9 @@
                 <ITEXT CH=" erat, pavīmentum quoque aedis marmore strātum, dēsuper vērō plumbum tēctum."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="32. Dē Chrocō et dē dēlūbrō Arvernō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="24540.5350318471" OwnPage="57" ItemID="534402827" PTYPE="4" WIDTH="522" HEIGHT="65.1210191082791" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 65.121 L0 65.121 L0 0 Z" copath="M0 0 L522 0 L522 65.121 L0 65.121 L0 0 Z" gXpos="136.0008" gYpos="24540.5350318471" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -5973,6 +6235,10 @@
                 <ITEXT CH="Alamannī invādēbant in Galliās. Sānctus Prīvātus, episcopus urbis Gabalitānae, erat in cryptā montis prope urbem. Chrocus iit ad urbem cum exercitū et repperit Prīvātum in monte. Chrocus iussit Prīvātum immolāre daemoniīs. Prīvātus refūtāvit, caedēbātur fūstibus, et mortuus est. Chrocus, autem, iit apud Arelātēnsum Galliārum urbem, verberātus est cum gladiō, et mortuus est, ob scelera eius contrā Deum."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="33. Dē martyribus quī circā Arvernum passī sunt." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="34. Dē sānctō Prīvātō martyre." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="25016.0976" OwnPage="60" ItemID="537127083" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="25016.0976" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -6186,6 +6452,9 @@
                 <ITEXT CH=" dictīs, reddidit spīritum. Chrīstiānī suscēpērunt corpus eius et sepelīvērunt eum."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="35. Dē Quirīnō episcopō et martyre." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="26168.5605095541" OwnPage="61" ItemID="541394187" PTYPE="4" WIDTH="522" HEIGHT="108.229299363054" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 108.229 L0 108.229 L0 0 Z" copath="M0 0 L522 0 L522 108.229 L0 108.229 L0 0 Z" gXpos="136.0008" gYpos="26168.5605095541" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -6397,6 +6666,9 @@
                 <ITEXT CH="."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="36. Dē nātīvitāte sānctī Mārtīnī et crucis inventiōne." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="26975.6942675159" OwnPage="63" ItemID="547254843" PTYPE="4" WIDTH="522" HEIGHT="83.4649681528645" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 83.465 L0 83.465 L0 0 Z" copath="M0 0 L522 0 L522 83.465 L0 83.465 L0 0 Z" gXpos="136.0008" gYpos="26975.6942675159" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -6586,6 +6858,10 @@
                 <ITEXT CH=" rediit ad propria."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="37. Dē Iacobō Nisebēnō episcopō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="38. Dē trānsitū Antōniī monachī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="27809.1072" OwnPage="65" ItemID="551559611" PTYPE="4" WIDTH="522" HEIGHT="37.0074496815469" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 37.0074 L0 37.0074 L0 0 Z" copath="M0 0 L522 0 L522 37.0074 L0 37.0074 L0 0 Z" gXpos="136.0008" gYpos="27809.1072" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -6750,6 +7026,10 @@
                 <ITEXT CH=" vocārētur ab incolīs."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="39. Dē adventū sānctī Mārtīnī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="40. Dē Melaniā mātrōnā." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="28668.8407643312" OwnPage="67" ItemID="554997787" PTYPE="4" WIDTH="522" HEIGHT="49.5286624203836" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 49.5287 L0 49.5287 L0 0 Z" copath="M0 0 L522 0 L522 49.5287 L0 49.5287 L0 0 Z" gXpos="136.0008" gYpos="28668.8407643312" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -6949,6 +7229,9 @@
                 <ITEXT CH=" Hieronimus; ab hōc vērō tempore Orosius presbyter plūs scrīpsit."/>
                 <trail PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="41. Dē interitū Valentis imperātōris." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="29411.7707006369" OwnPage="69" ItemID="558524155" PTYPE="4" WIDTH="522" HEIGHT="67.8726114649689" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 67.8726 L0 67.8726 L0 0 Z" copath="M0 0 L522 0 L522 67.8726 L0 67.8726 L0 0 Z" gXpos="136.0008" gYpos="29411.7707006369" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -7121,6 +7404,10 @@
                 <ITEXT CH="Maximus ā mīlitibus imperātor creātus est. Maximus oppressit Brittānnōs per tyrannidem. Maximus interfēcit Grātiānum imperātōrem cum dolīs. Ad hunc Maximum beātus Mārtīnus, iam episcopus, vēnit. Tunc Theodosius, quī tōtam spem in Deum posuerat, suscēpit tōtum imperium in locō Grātiānī. Et Theodosius interfēcit Maximum."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="42. Dē imperiō Theodosiī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="43. Dē interitū Maximī tyrannī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="30360.6114649682" OwnPage="71" ItemID="562489227" PTYPE="4" WIDTH="522" HEIGHT="38.9808917197442" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 38.9809 L0 38.9809 L0 0 Z" copath="M0 0 L522 0 L522 38.9809 L0 38.9809 L0 0 Z" gXpos="136.0008" gYpos="30360.6114649682" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -7308,6 +7595,9 @@
                 <ITEXT CH="In cuius locō Legonus episcopus subrogātur."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="44. Dē Urbicō Arvernōrum episcopō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="31254.12" OwnPage="73" ItemID="565966043" PTYPE="4" WIDTH="522" HEIGHT="92.1783439490464" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 92.1783 L0 92.1783 L0 0 Z" copath="M0 0 L522 0 L522 92.1783 L0 92.1783 L0 0 Z" gXpos="136.0008" gYpos="31254.12" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -7574,6 +7864,10 @@
                 <ITEXT CH="Erat vir, nōmine Artemius, quī erat lēgātus missus ā Trēverīs in Spāniam. Correptus est cum vī febrium. Hic Artemius relictus est aegrōtus apud Arvernōs. Nepotianus vīsitāvit eum et perūnxit eum cum oleō sānctō. Tunc Artemius nōn erat aegrōtus. Ergō Artemius remānsit apud Arvernōs, studēbat religiōnem, factus est clēricus, et posteā successit Nepotianō."/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="45. Dē sānctō Illidiō episcopō." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+                <ItemAttribute Name="TOC" Type="none" Value="46. Dē Nepotianō atque Artemiō episcopīs." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="766.0008" YPOS="31672.1232" OwnPage="76" ItemID="569899579" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="31672.1232" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -7791,6 +8085,9 @@
                 <ITEXT CH=" verba prōtrahimus? Īnfēlīx ego, quae dēbuī sorte merērī caelōs, hodiē dēmergō in abyssōs.&quot;"/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="47. Dē castitāte amantium." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="32884.2802547771" OwnPage="77" ItemID="574769819" PTYPE="4" WIDTH="522" HEIGHT="89.8853503184728" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 89.8854 L0 89.8854 L0 0 Z" copath="M0 0 L522 0 L522 89.8854 L0 89.8854 L0 0 Z" gXpos="136.0008" gYpos="32884.2802547771" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -8301,6 +8598,9 @@
                 <ITEXT CH=" prīvilēgium cupitis vindicāre, scītōte, quia prīmum eī monastērium cum Mediolanensibus fuit.&quot;"/>
                 <para PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="48. Dē trānsitū sānctī Mārtīnī." Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="34610.9044585987" OwnPage="81" ItemID="584273179" PTYPE="4" WIDTH="522" HEIGHT="40.8152866242017" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 40.8153 L0 40.8153 L0 0 Z" copath="M0 0 L522 0 L522 40.8153 L0 40.8153 L0 0 Z" gXpos="136.0008" gYpos="34610.9044585987" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -8706,6 +9006,9 @@
                 <ITEXT CH=" quisquam perītus dialecticā in arte grammaticus, quī haec aut stilō prōsaicō aut metricō dēpingeret versū: ingemēscēbant saepius plērīque, dīcentēs: 'Vae diēbus nostrīs, quia periit studium litterārum ā nōbīs, nec reperītur rhētor in populīs, quī gesta praesentia prōmulgāre possit in pāginīs'."/>
                 <trail PARENT="Latin"/>
             </StoryText>
+            <PageItemAttributes>
+                <ItemAttribute Name="TOC" Type="none" Value="Versiō Orīginālis" Parameter="" Relationship="none" RelationshipTo="" AutoAddTo="none"/>
+            </PageItemAttributes>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="36219.1392" OwnPage="85" ItemID="593896315" PTYPE="4" WIDTH="522" HEIGHT="78.267515923566" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 78.2675 L0 78.2675 L0 0 Z" copath="M0 0 L522 0 L522 78.2675 L0 78.2675 L0 0 Z" gXpos="136.0008" gYpos="36219.1392" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
@@ -23541,5 +23844,6 @@
             </StoryText>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="91688.6474726121" OwnPage="219" ItemID="891689403" PTYPE="2" WIDTH="522" HEIGHT="475.014947770091" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.118902364898646" LOCALSCY="0.118902364898646" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="7_urbes.png" IRENDER="0" EMBEDDED="0" path="M0 0 L522 0 L522 475.015 L0 475.015 L0 0 Z" copath="M0 0 L522 0 L522 475.015 L0 475.015 L0 0 Z" gXpos="136.0008" gYpos="91688.6474726121" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="136.0008" YPOS="1720.008" OwnPage="3" ItemID="1030168267" PTYPE="4" WIDTH="522" HEIGHT="191.43149044586" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 191.431 L0 191.431 L0 0 Z" copath="M0 0 L522 0 L522 191.431 L0 191.431 L0 0 Z" gXpos="136.0008" gYpos="1720.008" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="424243291"/>
     </DOCUMENT>
 </SCRIBUSUTF8NEW>
