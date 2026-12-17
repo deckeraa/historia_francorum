@@ -346,14 +346,14 @@
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="90708.3504000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="218" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="100.0008" PAGEYPOS="91540.3536000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="219" NAM="" MNAM="Latin left" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="91540.3536000001" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="220" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
-        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="417782379" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1112140.0008" gYpos="3873180061673.73" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="417782379" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1112140.0008" gYpos="3875953402900.72" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
                 <trail ALIGN="1"/>
             </StoryText>
         </MASTEROBJECT>
-        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1822787674" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="42173975242.0008" gYpos="3872922025919.61" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1822787674" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="42210731962.0008" gYpos="3875695367146.6" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
@@ -976,7 +976,7 @@
                 <para PARENT="Default Paragraph Style" ALIGN="1"/>
                 <ITEXT CH="All Rights Reserved"/>
                 <para PARENT="Default Paragraph Style" ALIGN="1"/>
-                <ITEXT CH="ISBN: TODO"/>
+                <ITEXT CH="ISBN: 9798153550664"/>
                 <para PARENT="Default Paragraph Style" ALIGN="1"/>
                 <ITEXT CH="Imprint: Independently published"/>
                 <para PARENT="Default Paragraph Style" ALIGN="1"/>
@@ -4143,7 +4143,9 @@
                 <ITEXT CH="20. Dē mīrābilibus et passiōne Chrīstī."/>
                 <para PARENT="Latin"/>
                 <tab/>
-                <ITEXT CH="Dominus noster Iēsūs Chrīstus praedicāvit paenitentiam et fēcit multa signa et prōdigia: fēcit aquam in vīnum, extīnxit febrēs, līberāvit obsessōs ab inmundīs spīritibus, et fēcit alia multa. Sed Iūdaēī, plēnī invidiā, volēbant interficere eum. Ergō, ut veterum vātum conplērentur ōrācula, Chrīstus ā discipulō trāditur, ā pontificibus condemnātur, ā Iūdaeīs inlūditur, cum inīquīs crucīfīgitur, ā mīlitibus, āmissō spīritū, cūstōdītur. Tenebrae super ūniversum mundum factae sunt, et multī hominēs cōnfessī sunt Iēsūm esse fīlium Deī."/>
+                <ITEXT CH="Dominus noster Iēsūs Chrīstus praedicāvit paenitentiam et fēcit multa signa et prōdigia: fēcit aquam in vīnum, extīnxit febrēs, līberāvit obsessōs ab inmundīs spīritibus, et fēcit multa alia signa. Sed Iūdaēī, plēnī invidiā, volēbant interficere eum. Ergō, ut veterum vātum conplērentur ōrācula, Chrīstus ā discipulō trāditur, ā pontificibus condemnātur, ā Iūdaeīs inlūditur, cum inīquīs"/>
+                <ITEXT FEATURES="inherit superscript" CH="1"/>
+                <ITEXT CH=" crucīfīgitur, ā mīlitibus, āmissō spīritū, cūstōdītur. Tenebrae super ūniversum mundum factae sunt, et multī hominēs cōnfessī sunt Iēsūm esse fīlium Deī."/>
                 <para PARENT="Latin"/>
             </StoryText>
             <PageItemAttributes>
@@ -4160,7 +4162,7 @@
                 <para PARENT="Vocab"/>
                 <ITEXT CH="adōrābant: they were adoring; 3rd person plural imperfect from adōrō, adōrāre, adōrāvī, adōrātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="alia: others; plural neuter accusative from alius, alia, alium"/>
+                <ITEXT CH="alia: other; plural neuter accusative from alius, alia, alium"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="āmissō: having been given up; singular masculine ablative participle from āmittō, āmittere, āmīsī, āmissum"/>
                 <para PARENT="Vocab"/>
@@ -15461,7 +15463,7 @@
                 <ITEXT CH="19. Dē mūneribus magōrum et necem īnfantium."/>
                 <para PARENT="Latin"/>
                 <tab/>
-                <ITEXT CH="Annō XLIII imperiī Augustī dominus noster Iēsūs Chrīstus, ut dīximus, ex virgine Marīā in Bēthleem, Dāvīd oppidum, secundum carnem nātus est. Cuius immēnsum sīdus magī ab oriente cernentēs, cum mūneribus veniunt et puerum supplicēs oblātīs dōnīs adōrant. Hērōdēs vērō ob zēlō rēgnī suī, dum Deum Chrīstum persequī nītitur, parvolōs īnfantēs interimit. Ipse quoque postmodum iūdiciō dīvīnō percussus est."/>
+                <ITEXT CH="Annō XLIII imperiī Augustī, dominus noster Iēsūs Chrīstus, ut dīximus, ex virgine Marīā in Bēthleem, Dāvīd oppidum, secundum carnem nātus est. Cuius immēnsum sīdus magī ab oriente cernentēs, cum mūneribus veniunt et puerum supplicēs oblātīs dōnīs adōrant. Hērōdēs vērō ob zēlō rēgnī suī, dum Deum Chrīstum persequī nītitur, parvolōs īnfantēs interimit. Ipse quoque postmodum iūdiciō dīvīnō percussus est."/>
                 <para PARENT="Latin"/>
             </StoryText>
             <PageItemAttributes>
@@ -24163,5 +24165,14 @@
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="136.0008" YPOS="91688.6474726121" OwnPage="219" ItemID="891689403" PTYPE="2" WIDTH="522" HEIGHT="475.014947770091" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.118902364898646" LOCALSCY="0.118902364898646" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="7_urbes.png" IRENDER="0" EMBEDDED="0" path="M0 0 L522 0 L522 475.015 L0 475.015 L0 0 Z" copath="M0 0 L522 0 L522 475.015 L0 475.015 L0 0 Z" gXpos="136.0008" gYpos="91688.6474726121" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
         <PAGEOBJECT XPOS="136.0008" YPOS="1720.008" OwnPage="3" ItemID="1030168267" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="136.0008" gYpos="1720.008" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="424243291"/>
+        <PAGEOBJECT XPOS="136.0008" YPOS="15447.4394904459" OwnPage="35" ItemID="1099817771" PTYPE="4" WIDTH="522" HEIGHT="80.7133757961783" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 80.7134 L0 80.7134 L0 0 Z" copath="M0 0 L522 0 L522 80.7134 L0 80.7134 L0 0 Z" gXpos="136.0008" gYpos="15447.4394904459" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FEATURES="inherit superscript" CH="1"/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="When he is crucified with the wicked."/>
+                <ITEXT CH=" This refers to the criminals who were crucified alongside Christ."/>
+                <trail PARENT="footnotes"/>
+            </StoryText>
+        </PAGEOBJECT>
     </DOCUMENT>
 </SCRIBUSUTF8NEW>
